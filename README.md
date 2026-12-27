@@ -4,6 +4,21 @@ A 2D action RPG prototype in development, built in Unity (C#) and set in my own 
 
 ## Screenshots
 
+**Boss encounter: Anilkaan**
+
+![Dialogue before the Anilkaan boss fight](boss-anilkaan.png)
+
+**Boss encounter: Acun**
+
+![The player facing the boss Acun](boss-acun.png)
+
+**The hero: Izarm'thas, Emperor of Lebarbia**
+
+![Izarm'thas in a dialogue scene](hero-izarmthas.png)
+
+**Character creation (work in progress)**
+
+![Character creation screen with races and stats](character-creation.png)
 
 ## About the game
 - Story campaign adapted from my own fantasy saga
