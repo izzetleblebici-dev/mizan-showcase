@@ -2,6 +2,9 @@
 
 A 2D action RPG prototype in development, built in Unity (C#) and set in my own original fantasy universe.
 
+## Screenshots
+
+
 ## About the game
 - Story campaign adapted from my own fantasy saga
 - Melee combat, enemy AI and boss fights
@@ -20,6 +23,3 @@ In development. The source code is in a private repository.
 
 ## Contact
 https://www.linkedin.com/in/izzet-leblebici-b35465184
-
-## Screenshots# mizan-showcase
-2D action RPG prototype in Unity (C#), set in my own original fantasy universe. Showcase page.
